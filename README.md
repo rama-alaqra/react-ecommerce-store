@@ -1,4 +1,4 @@
-# react-final-pro-gazasky
+# React E-commerce Store
 
 
 ## E-commerce React App
